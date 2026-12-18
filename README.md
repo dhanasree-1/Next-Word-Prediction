@@ -1,28 +1,41 @@
-# Next Word Prediction
+# Next Word Prediction for Multiple Sentences
 
 ## Project Description
-Next Word Prediction is a project that predicts the next word based on the text entered by the user.
+This project predicts the next possible word
+based on the sentence entered by the user.
 
 ## Objective
-The main objective of this project is to predict the most suitable next word and improve text typing efficiency.
-
-## Features
-- Predicts the next word.
-- Provides text suggestions.
-- Helps in faster typing.
+To develop a simple next-word prediction
+system using Python.
 
 ## Technologies Used
-- Add your programming language here.
-- Add your libraries or frameworks here.
+- Python
+- Visual Studio Code
 
-## Project Structure
-Add your project files and folders here.
+## Features
+1. Accepts multiple sentences.
+2. Predicts the next possible word.
+3. Displays the completed sentence.
+4. Uses a word-pair prediction model.
+
+## Working
+The system reads sentences from a dataset.
+It learns word patterns and predicts the
+next word based on the last two words.
 
 ## How to Run
-1. Clone this repository.
-2. Open the project folder.
-3. Install the required dependencies.
-4. Run the main project file.
+1. Install Python.
+2. Open the project in VS Code.
+3. Open the terminal.
+4. Run: python main.py
+5. Enter a sentence to get the prediction.
 
-## Author
-Your Name
+## Project Files
+- main.py - Python source code
+- dataset.txt - Training sentences
+- README.md - Project documentation
+
+## Conclusion
+This project demonstrates a basic
+Natural Language Processing concept
+called Next Word Prediction.
